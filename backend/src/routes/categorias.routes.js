@@ -1,0 +1,21 @@
+import { Router } from "express"
+import { methodHTTP as categoriaController } from "../controllers/categoria.controllers.js"
+
+const router = Router()
+
+// Obtener todas las categorías
+router.get("/", categoriaController.getCategorias)
+
+// Obtener una categoría por ID
+router.get("/:id", categoriaController.getCategoriaById)
+
+// Crear nueva categoría
+router.post("/", categoriaController.createCategoria)
+
+// Actualizar categoría
+router.put("/:id", categoriaController.updateCategoria)
+
+// Eliminar categoría
+router.delete("/:id", categoriaController.deleteCategoria)
+
+export default router

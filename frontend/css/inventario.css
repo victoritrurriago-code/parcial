@@ -1,0 +1,290 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  display: flex;
+  background-color: #000000;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.navv {
+  margin: auto;
+  padding: auto;
+  display: flex;
+}
+
+.logo-container {
+  border-bottom: 2px solid #00dbb9;
+  margin-bottom: 1rem;
+}
+
+/* Color System for Car Parts Theme */
+.color1 {
+  background-color: #00dbb9;
+} /* Turquoise - Primary */
+.color2 {
+  background-color: #ff0b8f;
+} /* Pink - Danger/Delete */
+.color3 {
+  background-color: #ff6334;
+} /* Orange - Warning */
+.color4 {
+  background-color: #101928;
+} /* Dark Blue */
+.color5 {
+  background-color: #ffa700;
+} /* Amber - Success/Edit */
+.color6 {
+  background-color: #a9cad5;
+} /* Light Blue */
+.color7 {
+  background-color: #004b63;
+} /* Deep Blue */
+
+.border1 {
+  border-color: #00dbb9;
+}
+.border2 {
+  border-color: #ff0b8f;
+}
+.border3 {
+  border-color: #ff6334;
+}
+.border4 {
+  border-color: #101928;
+}
+.border5 {
+  border-color: #ffa700;
+}
+.border6 {
+  border-color: #a9cad5;
+}
+.border7 {
+  border-color: #004b63;
+}
+
+.texcolor1 {
+  font-weight: 700;
+  color: #00dbb9;
+  text-shadow: 0 0 10px rgba(0, 219, 185, 0.5);
+}
+
+.texcolor3 {
+  color: #fcfcfc !important;
+  transition: all 0.3s ease;
+}
+
+.texcolor3:hover {
+  color: #00dbb9 !important;
+}
+
+.texcosize {
+  font-weight: lighter;
+  font-style: oblique;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+.divcueta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.menu-cuenta {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #1a2332 0%, #233249 100%);
+  border-bottom: 2px solid #00dbb9;
+}
+
+.cuenta {
+  width: 4rem;
+  height: 4rem;
+  margin-bottom: 0.3rem;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #00dbb9;
+  box-shadow: 0 0 15px rgba(0, 219, 185, 0.4);
+}
+
+.cuenta2 {
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: cover;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #00dbb9, #004b63);
+}
+
+#div3 {
+  overflow: auto;
+  width: 100%;
+  padding: 2rem;
+  background-color: #121a27;
+  height: calc(100vh - 140px);
+}
+
+#div2 {
+  width: 100%;
+  height: 100vh;
+  padding: 1rem;
+  background: linear-gradient(180deg, #0d1520 0%, #1a2332 100%);
+  border-right: 3px solid #00dbb9;
+  box-shadow: 5px 0 20px rgba(0, 219, 185, 0.2);
+}
+
+.menu-item {
+  border-radius: 8px;
+  margin: 0.5rem 0;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  background-color: rgba(0, 219, 185, 0.1);
+  transform: translateX(10px);
+}
+
+th {
+  color: #ffa700 !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+td {
+  color: #e0e0e0 !important;
+  vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(0, 219, 185, 0.05);
+  cursor: pointer;
+}
+
+.conta::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+  background-color: #121a27;
+}
+
+.conta::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00dbb9, #004b63);
+  border-radius: 5px;
+}
+
+.conta::-webkit-scrollbar-thumb:hover {
+  background: #00dbb9;
+}
+
+.div2 {
+  width: 100%;
+  height: 100vh;
+}
+
+.menu-busqueda {
+  background: linear-gradient(135deg, #004b63, #00dbb9);
+  border-radius: 10px !important;
+  color: white !important;
+}
+
+.alert-danger {
+  background-color: #ff0b8f !important;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.alert-info {
+  background-color: #00dbb9 !important;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.btn {
+  color: #ffffff !important;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.badge {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.modal-content {
+  background: linear-gradient(135deg, #1a2332, #233249);
+  color: white;
+  border: 2px solid #00dbb9;
+}
+
+.modal-header {
+  border-bottom: 2px solid #00dbb9;
+}
+
+.modal-footer {
+  border-top: 2px solid #004b63;
+}
+
+.form-control,
+.form-select {
+  background-color: #1a2332;
+  border: 2px solid #004b63;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #233249;
+  border-color: #00dbb9;
+  color: white;
+  box-shadow: 0 0 10px rgba(0, 219, 185, 0.3);
+}
+
+.form-label {
+  color: #00dbb9;
+  margin-bottom: 0.5rem;
+}
+
+.table-responsive {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+footer {
+  background: linear-gradient(135deg, #0d1520, #1a2332);
+  border-top: 2px solid #00dbb9;
+}
+
+/* Animation for loading */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.d-none {
+  display: none !important;
+}
